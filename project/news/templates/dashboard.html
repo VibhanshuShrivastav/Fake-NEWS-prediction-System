@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="row">
+
+    <div class="col-md-4">
+        <div class="card shadow p-3 text-center">
+            <h5>Total Predictions</h5>
+            <h2>{{ total }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow p-3 text-center">
+            <h5>Real News</h5>
+            <h2 class="text-success">{{ real }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow p-3 text-center">
+            <h5>Fake News</h5>
+            <h2 class="text-danger">{{ fake }}</h2>
+        </div>
+    </div>
+
+</div>
+
+<div class="card shadow mt-4 p-4 text-center">
+    <h4>Prediction Distribution</h4>
+    <img src="data:image/png;base64,{{ chart }}" class="img-fluid">
+</div>
+
+{% endblock %}
